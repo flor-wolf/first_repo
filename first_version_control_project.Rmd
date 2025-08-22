@@ -1,0 +1,14 @@
+---
+title: "Firstr version control project"
+author: Florian Wolf
+output: html_document
+date: "2025-08-22"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+My *first* version controlled project in RStudio.
+
+plot(cars)
