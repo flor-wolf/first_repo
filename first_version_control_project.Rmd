@@ -1,5 +1,5 @@
 ---
-title: "Firstr version control project"
+title: "First version control project"
 author: Florian Wolf
 output: html_document
 date: "2025-08-22"
